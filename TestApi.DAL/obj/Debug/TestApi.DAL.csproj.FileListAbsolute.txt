@@ -1,0 +1,11 @@
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\bin\Debug\TestApi.DAL.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\bin\Debug\TestApi.DAL.pdb
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\bin\Debug\EntityFramework.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\bin\Debug\EntityFramework.xml
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\obj\Debug\TestApi.DAL.csproj.AssemblyReference.cache
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\obj\Debug\TestApi.DAL.csproj.CoreCompileInputs.cache
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\obj\Debug\TestApi..10AD098A.Up2Date
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\obj\Debug\TestApi.DAL.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.DAL\obj\Debug\TestApi.DAL.pdb

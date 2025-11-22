@@ -1,0 +1,6 @@
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Models\bin\Debug\TestApi.Models.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Models\bin\Debug\TestApi.Models.pdb
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Models\obj\Debug\TestApi.Models.csproj.AssemblyReference.cache
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Models\obj\Debug\TestApi.Models.csproj.CoreCompileInputs.cache
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Models\obj\Debug\TestApi.Models.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Models\obj\Debug\TestApi.Models.pdb

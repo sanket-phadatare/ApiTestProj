@@ -1,0 +1,14 @@
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\TestApi.Repositories.dll.config
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\TestApi.Repositories.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\TestApi.Repositories.pdb
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\EntityFramework.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\TestApi.DAL.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\TestApi.DAL.pdb
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\EntityFramework.xml
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\obj\Debug\TestApi.Repositories.csproj.AssemblyReference.cache
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\obj\Debug\TestApi.Repositories.csproj.CoreCompileInputs.cache
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\obj\Debug\TestApi..7EA6B81C.Up2Date
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\obj\Debug\TestApi.Repositories.dll
+C:\Users\sanke\OneDrive\Desktop\WEBAPIDEMOS\WEB-API Demos\TestApi.Repositories\obj\Debug\TestApi.Repositories.pdb
